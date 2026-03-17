@@ -29,4 +29,4 @@ The robot uses line sensors to detect the path and adjusts motor speed and direc
 - Embedded control logic
 
 ## Author
-- [Your Name]
+- Pham Tien Dat
